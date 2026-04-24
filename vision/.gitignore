@@ -1,0 +1,11 @@
+python311/
+Lib/
+Scripts/
+DLLs/
+tools/
+tcl/
+libs/
+env311/
+.venv/
+__pycache__/
+*.pyc
